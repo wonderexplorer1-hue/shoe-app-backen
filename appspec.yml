@@ -1,0 +1,18 @@
+version: 0.0
+os: linux
+files:
+  - source: /
+    destination: /home/ubuntu/backend
+hooks:
+  BeforeInstall:
+    - location: clean_root.sh
+      timeout: 300
+      runas: ubuntu
+  AfterInstall:
+    - location: change_permission.sh
+      timeout: 300
+      runas: ubuntu
+  ApplicationStart:
+    - location: deploy.sh
+      timeout: 300
+      runas: ubuntu

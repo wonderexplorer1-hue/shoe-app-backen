@@ -1,0 +1,84 @@
+{
+  "kind": "collectionType",
+  "collectionName": "products",
+  "info": {
+    "singularName": "product",
+    "pluralName": "products",
+    "displayName": "Products",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "tag": {
+      "type": "string",
+      "required": true
+    },
+    "name": {
+      "type": "string",
+      "required": true
+    },
+    "isSolid": {
+      "type": "boolean"
+    },
+    "solidImageUrl": {
+      "type": "string"
+    },
+    "fgImageUrl": {
+      "type": "string"
+    },
+    "bgImageUrl": {
+      "type": "string"
+    },
+    "price": {
+      "type": "json",
+      "required": true
+    },
+    "sideImages": {
+      "type": "json"
+    },
+    "isFeatured": {
+      "type": "boolean"
+    },
+    "parallax": {
+      "type": "enumeration",
+      "enum": [
+        "zoomIn",
+        "zoomOut",
+        "normal"
+      ]
+    },
+    "showcase": {
+      "type": "boolean"
+    },
+    "type": {
+      "type": "enumeration",
+      "enum": [
+        "comingSoon",
+        "orderNow",
+        "linked",
+        "unPublished"
+      ]
+    },
+    "link": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text"
+    },
+    "dateTime": {
+      "type": "string"
+    },
+    "timezone": {
+      "type": "string"
+    },
+    "rating": {
+      "type": "integer"
+    },
+    "featuredOrder": {
+      "type": "string"
+    }
+  }
+}
